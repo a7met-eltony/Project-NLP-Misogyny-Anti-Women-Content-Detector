@@ -1,5 +1,6 @@
 # Project-NLP-Misogyny-Anti-Women-Content-Detector
 An intelligent system to classify text as misogynistic or safe towards women
+
 About the Model
 Model: Logistic Regression
 Vectorizer: TF-IDF
